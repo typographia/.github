@@ -1,0 +1,2 @@
+# .github
+Typographia organization profile
