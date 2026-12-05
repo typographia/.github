@@ -2,6 +2,15 @@
 
 Typesetting engines and PDF tooling.
 
+## Workspaces
+
+The two unified development workspaces hold every crate as a git submodule:
+
+- [typographia/prelum](https://github.com/typographia/prelum) — Prelum, a
+  clean-room TeX engine.
+- [typographia/torcular](https://github.com/typographia/torcular) — Torcular, a
+  PDF engine and reader.
+
 ## Projects
 
 - **Prelum** — a clean-room TeX engine: input and expansion, box/glue,
